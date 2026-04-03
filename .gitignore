@@ -8,4 +8,15 @@ venv
 venv
 /venv/
 venv/
-
+/venv/*
+/venv/**/*
+pycache
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.Python
+build
+develop-eggs
+pycache/
+_pycache_
